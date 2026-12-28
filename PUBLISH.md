@@ -1,6 +1,6 @@
 # Publishing on openwebui.com (browser step)
 
-Needs a person: sign in at https://openwebui.com with **Continue with GitHub** (the mikemelen account),
+Needs a person: sign in at https://openwebui.com with **Continue with GitHub** (the owner's GitHub account),
 then share the Tool. The site's form is behind sign-in, so the exact field set was not seen; these are
 the values to use for the fields it shows.
 
